@@ -8,7 +8,7 @@ Keep index.html and the images folder side by side, exactly as they are.
 
 
 1) SIGNUP FORMS (already done)
-  Both signup forms send to the "Tardigrade Toys Sign-Up Form" Google Form; answers
+  The signup form at the bottom of the page sends to the "Tardigrade Toys Sign-Up Form" Google Form; answers
   land in that form's Responses tab / linked Sheet. First name, ZIP, kids' ages and
   prototype testing appear in the form's "Optional Comment or Feedback" column.
   (Contact email info@tardigradetoys.com is already filled in; there is no Instagram link.)
