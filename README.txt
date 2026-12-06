@@ -7,16 +7,10 @@ WHAT'S IN THIS FOLDER
 Keep index.html and the images folder side by side, exactly as they are.
 
 
-1) BEFORE YOU UPLOAD: 1 THING TO FILL IN (open index.html in any text editor)
-  a. Signup forms: search for YOUR_FORM_ENDPOINT (it appears twice) and replace it
-     with the form address from your email tool or form service:
-       - Formspree (simplest; free tier): create a form, copy its address,
-         e.g. https://formspree.io/f/abcd1234
-       - Mailchimp / Kit / MailerLite: use the "embedded form" address they give you.
-         These tools may expect their own field names (Mailchimp uses EMAIL and FNAME,
-         for example). If signups arrive empty, rename the name="email" and
-         name="first_name" fields in index.html to match what the tool expects.
-     Until you do this, the Sign up buttons won't work.
+1) SIGNUP FORMS (already done)
+  Both signup forms send to the "Tardigrade Toys Sign-Up Form" Google Form; answers
+  land in that form's Responses tab / linked Sheet. First name, ZIP, kids' ages and
+  prototype testing appear in the form's "Optional Comment or Feedback" column.
   (Contact email info@tardigradetoys.com is already filled in; there is no Instagram link.)
   Optional: replace the two "Photo" placeholder boxes with real product photos.
 

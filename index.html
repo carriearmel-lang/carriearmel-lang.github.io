@@ -16,9 +16,10 @@ a{color:#8C1426}a:hover{color:#6A0F1D}
 </head>
 <body>
 <!--
-  SIGNUP FORMS: replace YOUR_FORM_ENDPOINT (two places below) with the form URL
-  from your email tool (Mailchimp, Kit, MailerLite) or a form service (e.g. Formspree).
-  See README.txt.
+  SIGNUP FORMS: both forms send to the "Tardigrade Toys Sign-Up Form" Google Form.
+  Email goes to the form's email field and "Send me" to its content question; first
+  name, ZIP, kids' ages and prototype testing are written into its comment box by the
+  script at the bottom of this page.
 -->
 <div style="background-color: #EFE4CF; background-image: linear-gradient(#DFD0B0 1px, transparent 1px), linear-gradient(90deg, #DFD0B0 1px, transparent 1px); background-size: 28px 28px; font-family: 'Courier Prime', monospace; color: #2B2A27; font-size: 1.05rem; line-height: 1.6">
 
@@ -54,10 +55,10 @@ a{color:#8C1426}a:hover{color:#6A0F1D}
 <h1 style="margin: 0 0 18px; font-family: 'Caveat', cursive; font-weight: 700; font-size: clamp(3rem, 7vw, 5rem); line-height: 0.95">Rip it <span style="text-decoration: underline; text-decoration-color: #8C1426; text-decoration-thickness: 5px; text-underline-offset: 8px">apart.</span><br>Build it back.<br>Play inside.</h1>
 <div style="display: inline-block; transform: rotate(-3deg); border: 3px solid #8C1426; color: #8C1426; padding: 6px 14px; font-weight: 700; letter-spacing: 0.12em; margin-bottom: 22px">PULL-APART POP-UPS · AGES 5+</div>
 <p style="margin: 0 0 26px; max-width: 34rem; text-wrap: pretty">Sturdy pop-ups made of special waterproof paper, held together with hook-and-loop tabs. Kids pull them apart into flat pieces and rebuild them, figuring out how each fold and hinge makes the 3D shape. Take them anywhere, then fold them flat onto a bookshelf.</p>
-<form action="YOUR_FORM_ENDPOINT" method="POST" style="position: relative; display: flex; flex-wrap: wrap; align-items: center; gap: 10px; max-width: 32rem; background: #FFFDF7; border: 2px solid #2B2A27; border-radius: 12px 40px 40px 12px; padding: 14px 18px">
+<form action="https://docs.google.com/forms/d/e/1FAIpQLSeIYvkdZrceqluv23yFsmmQAyGdJvcfxZ7DKzajsPyOQLpR6g/formResponse" method="POST" data-gform style="position: relative; display: flex; flex-wrap: wrap; align-items: center; gap: 10px; max-width: 32rem; background: #FFFDF7; border: 2px solid #2B2A27; border-radius: 12px 40px 40px 12px; padding: 14px 18px">
 <div aria-hidden="true" style="position: absolute; top: -12px; right: 60px; width: 76px; height: 22px; background: rgba(140, 20, 38, 0.72); transform: rotate(5deg)"></div>
 <label for="fgHeroEmail" style="flex: 1 1 100%; font-family: 'Caveat', cursive; font-weight: 700; font-size: 1.5rem; line-height: 1">Get first looks at new toys</label>
-<input id="fgHeroEmail" name="email" type="email" required placeholder="you@example.com" style="flex: 1 1 200px; min-width: 0; padding: 12px 14px; border: 2px solid #C9B98F; border-radius: 8px; font: inherit; background: #FFFFFF">
+<input id="fgHeroEmail" name="emailAddress" type="email" required placeholder="you@example.com" style="flex: 1 1 200px; min-width: 0; padding: 12px 14px; border: 2px solid #C9B98F; border-radius: 8px; font: inherit; background: #FFFFFF">
 <input type="hidden" name="source" value="website-hero">
 <button type="submit" style="padding: 12px 18px; border: none; border-radius: 8px; background: #8C1426; color: #FFFFFF; font: inherit; font-weight: 700; cursor: pointer">Sign up</button>
 </form>
@@ -165,12 +166,12 @@ a{color:#8C1426}a:hover{color:#6A0F1D}
 <div aria-hidden="true" style="position: absolute; top: -14px; left: 50%; margin-left: -50px; width: 100px; height: 24px; background: rgba(23, 138, 138, 0.72); transform: rotate(-3deg)"></div>
 <h2 style="margin: 0 0 6px; font-family: 'Caveat', cursive; font-weight: 700; font-size: 2.75rem; line-height: 1; color: #8C1426">Join the expedition</h2>
 <p style="margin: 0 0 24px">New toys, short how-to videos, pop-up play events and chances to test prototypes. A few emails a year at most, and you can unsubscribe anytime.</p>
-<form action="YOUR_FORM_ENDPOINT" method="POST" style="display: flex; flex-direction: column; gap: 18px">
+<form action="https://docs.google.com/forms/d/e/1FAIpQLSeIYvkdZrceqluv23yFsmmQAyGdJvcfxZ7DKzajsPyOQLpR6g/formResponse" method="POST" data-gform style="display: flex; flex-direction: column; gap: 18px">
 <input type="hidden" name="source" value="website-signup">
 <div style="display: flex; flex-wrap: wrap; gap: 16px">
 <div style="flex: 1 1 240px; display: flex; flex-direction: column; gap: 4px">
 <label for="fgEmail" style="font-weight: 700; font-size: 0.85rem; letter-spacing: 0.06em">EMAIL <span style="color: #8C1426">(REQUIRED)</span></label>
-<input id="fgEmail" name="email" type="email" required style="padding: 12px 14px; border: 2px solid #C9B98F; border-radius: 8px; font: inherit; background: #FFFFFF">
+<input id="fgEmail" name="emailAddress" type="email" required style="padding: 12px 14px; border: 2px solid #C9B98F; border-radius: 8px; font: inherit; background: #FFFFFF">
 </div>
 <div style="flex: 1 1 160px; display: flex; flex-direction: column; gap: 4px">
 <label for="fgName" style="font-weight: 700; font-size: 0.85rem; letter-spacing: 0.06em">FIRST NAME</label>
@@ -193,10 +194,10 @@ a{color:#8C1426}a:hover{color:#6A0F1D}
 <fieldset style="border: none; margin: 0; padding: 0">
 <legend style="font-weight: 700; font-size: 0.85rem; letter-spacing: 0.06em; margin-bottom: 4px">SEND ME</legend>
 <div style="display: flex; flex-wrap: wrap; gap: 4px 22px">
-<label style="display: flex; align-items: center; gap: 8px; min-height: 44px"><input type="checkbox" name="interests" value="New toys" checked> New toys</label>
-<label style="display: flex; align-items: center; gap: 8px; min-height: 44px"><input type="checkbox" name="interests" value="How-to videos and blog" checked> How-to videos &amp; blog</label>
-<label style="display: flex; align-items: center; gap: 8px; min-height: 44px"><input type="checkbox" name="interests" value="Pop-up play events" checked> Pop-up play events</label>
-<label style="display: flex; align-items: center; gap: 8px; min-height: 44px"><input type="checkbox" name="interests" value="Testing prototypes"> Testing prototypes</label>
+<label style="display: flex; align-items: center; gap: 8px; min-height: 44px"><input type="checkbox" name="entry.1411544114" value="Product/Service Updates" checked> New toys</label>
+<label style="display: flex; align-items: center; gap: 8px; min-height: 44px"><input type="checkbox" name="entry.1411544114" value="Blog Posts/Articles" checked> How-to videos &amp; blog</label>
+<label style="display: flex; align-items: center; gap: 8px; min-height: 44px"><input type="checkbox" name="entry.1411544114" value="Event Invitations" checked> Pop-up play events</label>
+<label style="display: flex; align-items: center; gap: 8px; min-height: 44px"><input type="checkbox" name="testing_prototypes" value="yes"> Testing prototypes</label>
 </div>
 </fieldset>
 <button type="submit" style="align-self: flex-start; padding: 14px 26px; border: none; border-radius: 8px; background: #8C1426; color: #FFFFFF; font: inherit; font-weight: 700; letter-spacing: 0.06em; cursor: pointer">SIGN ME UP</button>
@@ -212,5 +213,32 @@ a{color:#8C1426}a:hover{color:#6A0F1D}
 </footer>
 
 </div>
+<script>
+// Sends sign-ups to the Google Form and shows a thank-you without leaving the page.
+document.querySelectorAll('form[data-gform]').forEach(function (form) {
+  form.addEventListener('submit', function (e) {
+    e.preventDefault();
+    var d = new FormData(form), out = new URLSearchParams(), notes = [];
+    out.append('emailAddress', d.get('emailAddress'));
+    d.getAll('entry.1411544114').forEach(function (v) { out.append('entry.1411544114', v); });
+    if (d.get('first_name')) notes.push('First name: ' + d.get('first_name'));
+    if (d.get('zip')) notes.push('ZIP: ' + d.get('zip'));
+    if (d.getAll('kids_ages').length) notes.push("Kids' ages: " + d.getAll('kids_ages').join(', '));
+    if (d.get('testing_prototypes')) notes.push('Wants to test prototypes');
+    notes.push('Signed up from: ' + (d.get('source') || 'website'));
+    out.append('entry.2056862365', notes.join('\n'));
+    var btn = form.querySelector('button[type="submit"]');
+    btn.disabled = true;
+    fetch(form.action, { method: 'POST', mode: 'no-cors', body: out })
+      .then(function () {
+        form.innerHTML = '<p style="margin: 0; font-family: \'Caveat\', cursive; font-weight: 700; font-size: 1.6rem; color: #8C1426">Thanks! You\'re on the expedition list.</p>';
+      })
+      .catch(function () {
+        btn.disabled = false;
+        alert('Sorry, that didn\'t go through. Please try again.');
+      });
+  });
+});
+</script>
 </body>
 </html>
